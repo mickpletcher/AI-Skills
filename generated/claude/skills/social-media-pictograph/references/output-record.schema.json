@@ -1,0 +1,397 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Social Media Pictograph response record v1",
+  "type": "object",
+  "properties": {
+    "status": {
+      "enum": [
+        "rendered-and-verified",
+        "rendered-draft",
+        "design-only",
+        "needs-input",
+        "routed-away"
+      ]
+    },
+    "mode": {
+      "enum": [
+        "conceptual",
+        "quantitative",
+        "none"
+      ]
+    },
+    "route": {
+      "$ref": "#/$defs/nullable_text"
+    },
+    "placement": {
+      "$ref": "#/$defs/nullable_text"
+    },
+    "dimensions": {
+      "type": "object",
+      "properties": {
+        "preset": {
+          "$ref": "#/$defs/size"
+        },
+        "requested": {
+          "$ref": "#/$defs/size"
+        },
+        "actual": {
+          "$ref": "#/$defs/size"
+        }
+      },
+      "required": [
+        "preset",
+        "requested",
+        "actual"
+      ],
+      "additionalProperties": false
+    },
+    "artifact": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "object",
+          "properties": {
+            "path": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "format": {
+              "enum": [
+                "PNG",
+                "JPEG"
+              ]
+            },
+            "sha256": {
+              "type": "string",
+              "pattern": "^[0-9a-f]{64}$"
+            },
+            "bytes": {
+              "type": "integer",
+              "minimum": 1,
+              "maximum": 33554432
+            }
+          },
+          "required": [
+            "path",
+            "format",
+            "sha256",
+            "bytes"
+          ],
+          "additionalProperties": false
+        }
+      ]
+    },
+    "operations": {
+      "type": "object",
+      "properties": {
+        "image_understanding": {
+          "$ref": "#/$defs/op_state"
+        },
+        "image_generation_or_editing": {
+          "$ref": "#/$defs/op_state"
+        },
+        "file_access": {
+          "$ref": "#/$defs/op_state"
+        },
+        "code_execution": {
+          "$ref": "#/$defs/op_state"
+        },
+        "raster_inspection": {
+          "$ref": "#/$defs/op_state"
+        },
+        "artifact_delivery": {
+          "$ref": "#/$defs/op_state"
+        },
+        "web_retrieval": {
+          "$ref": "#/$defs/op_state"
+        }
+      },
+      "required": [
+        "image_understanding",
+        "image_generation_or_editing",
+        "file_access",
+        "code_execution",
+        "raster_inspection",
+        "artifact_delivery",
+        "web_retrieval"
+      ],
+      "additionalProperties": false
+    },
+    "checks": {
+      "type": "object",
+      "properties": {
+        "decode": {
+          "$ref": "#/$defs/check_state"
+        },
+        "exact_size": {
+          "$ref": "#/$defs/check_state"
+        },
+        "spelling": {
+          "$ref": "#/$defs/check_state"
+        },
+        "counts": {
+          "$ref": "#/$defs/check_state"
+        },
+        "safe_margins": {
+          "$ref": "#/$defs/check_state"
+        },
+        "text_contrast": {
+          "$ref": "#/$defs/check_state"
+        },
+        "mark_contrast": {
+          "$ref": "#/$defs/check_state"
+        },
+        "color_independent": {
+          "$ref": "#/$defs/check_state"
+        },
+        "reading_order": {
+          "$ref": "#/$defs/check_state"
+        },
+        "full_size": {
+          "$ref": "#/$defs/check_state"
+        },
+        "mobile": {
+          "$ref": "#/$defs/check_state"
+        },
+        "alt_text_match": {
+          "$ref": "#/$defs/check_state"
+        },
+        "source_fidelity": {
+          "$ref": "#/$defs/check_state"
+        },
+        "privacy": {
+          "$ref": "#/$defs/check_state"
+        },
+        "destination_overlay": {
+          "$ref": "#/$defs/check_state"
+        }
+      },
+      "required": [
+        "decode",
+        "exact_size",
+        "spelling",
+        "counts",
+        "safe_margins",
+        "text_contrast",
+        "mark_contrast",
+        "color_independent",
+        "reading_order",
+        "full_size",
+        "mobile",
+        "alt_text_match",
+        "source_fidelity",
+        "privacy",
+        "destination_overlay"
+      ],
+      "additionalProperties": false
+    },
+    "alt_text": {
+      "$ref": "#/$defs/nullable_text"
+    },
+    "brief": {
+      "$ref": "#/$defs/nullable_text"
+    },
+    "text_equivalent": {
+      "$ref": "#/$defs/nullable_text"
+    },
+    "privacy_gate": {
+      "enum": [
+        "cleared",
+        "pending",
+        "not_assessed",
+        "not_required"
+      ]
+    },
+    "public_action": {
+      "const": false
+    }
+  },
+  "required": [
+    "status",
+    "mode",
+    "route",
+    "placement",
+    "dimensions",
+    "artifact",
+    "operations",
+    "checks",
+    "alt_text",
+    "brief",
+    "text_equivalent",
+    "privacy_gate",
+    "public_action"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "nullable_text": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      ]
+    },
+    "size": {
+      "anyOf": [
+        {
+          "type": "null"
+        },
+        {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 100000
+          },
+          "minItems": 2,
+          "maxItems": 2
+        }
+      ]
+    },
+    "op_state": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "enum": [
+            "available",
+            "unavailable",
+            "failed",
+            "untested",
+            "not_required"
+          ]
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    },
+    "check_state": {
+      "type": "array",
+      "prefixItems": [
+        {
+          "enum": [
+            "passed",
+            "failed",
+            "not_run",
+            "not_applicable"
+          ]
+        },
+        {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      ],
+      "minItems": 2,
+      "maxItems": 2
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "needs-input",
+              "routed-away"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "brief": {
+            "type": "null"
+          },
+          "alt_text": {
+            "type": "null"
+          },
+          "text_equivalent": {
+            "type": "null"
+          },
+          "artifact": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "privacy_gate": {
+            "enum": [
+              "pending",
+              "not_assessed"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "status": {
+            "const": "needs-input"
+          },
+          "brief": {
+            "type": "null"
+          },
+          "alt_text": {
+            "type": "null"
+          },
+          "text_equivalent": {
+            "type": "null"
+          },
+          "artifact": {
+            "type": "null"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "routed-away"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "privacy_gate": {
+            "const": "not_required"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "rendered-draft",
+              "rendered-and-verified",
+              "design-only"
+            ]
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "privacy_gate": {
+            "const": "cleared"
+          }
+        }
+      }
+    }
+  ]
+}

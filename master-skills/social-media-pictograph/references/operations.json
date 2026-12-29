@@ -1,0 +1,15 @@
+{
+  "schema_version": 1,
+  "scope": "Skill-local runtime operation checklist; supplements the existing shared model capability vocabulary without changing its schema.",
+  "states": ["available", "unavailable", "failed", "untested", "not_required"],
+  "operations": {
+    "image_understanding": "Actually inspect the provided pixels; if inaccessible ask for description. Do not infer unseen content.",
+    "image_generation_or_editing": "Check separately from image understanding and code execution; use only authorized tools and sanitized inputs; record actual returned raster or failure.",
+    "file_access": "Verify supplied source/reference and output path access; do not invent filenames.",
+    "code_execution": "Use an authorized bounded local canary/helper for exact-count work, without installing dependencies or bypassing sandbox restrictions.",
+    "raster_inspection": "Decode and measure the real artifact, visually inspect actual content; generating a preview alone does not establish visual review.",
+    "artifact_delivery": "Verify that a file or native image is actually available to the requester before claiming it can be downloaded.",
+    "web_retrieval": "Use only when current facts or exact destination rules are needed and authorized."
+  },
+  "evidence": "For each needed operation record state and an observed result/tool failure or explicit reason not attempted. No permission is granted by these declarations."
+}

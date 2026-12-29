@@ -1,0 +1,66 @@
+{
+  "version": "0.2.2",
+  "instruction_sha256": {
+    "chatgpt": "d1c712fb91576382fe68b73cd8f60e71f85a28cfb009625b6953b6d096876a75",
+    "claude": "0f6ac36bdc74011c59ac186f47ff56109e88affc631c39b3e2c096fec50dac9f",
+    "cursor": "8f82ff35fc51c0dc45ff35efdc77ae5702e730cfb7146022286cdd5d92066ae2",
+    "codex": "c216814e07779898ca6f3c4914e1119c2f081bb2bd9416bdabbb5a76c7b3903b"
+  },
+  "gates": {
+    "canonical_validation": {
+      "state": "passed",
+      "scope": "local",
+      "evidence": "Clean patch matches exact candidate diff SHA-256. Fresh local generated check, 39 compatibility maps, 46 skills zero issues, 328 tests (321 passed, 7 environment skips), 32 required feature tests, 24 contract scenarios and 99 negative checks all pass. See local-CI-status.txt and logs. Additional non-matrix Python 3.13.5/Pillow 11.1.0/PyYAML 6.0.2 run: 328 tests (321 pass, seven environment skips), 32/32 required helpers, generated/compatibility/repository/self-test pass. No exact hosted matrix or PowerShell execution."
+    },
+    "synthetic_response_records": {
+      "state": "passed",
+      "scope": "bounded",
+      "evidence": "Revalidated all 108 original preserved schema/state/identity and scenario-oracle checks; unchanged original score: 107 pass, 1 partial. Separate reviewer-directed corrected record passes too. See historical-record-revalidation.json and corrected-review-record-validation.json. Not fresh native scenario runs."
+    },
+    "local_artwork_accessibility": {
+      "state": "passed",
+      "scope": "local",
+      "evidence": "Original 19 verified artworks remain passed. Authorized separate image-tool correction of the remaining draft: local margin >=19.856% (8% threshold), bottom >=26.555% (previous 6.62%), 7 sampled pixel pairs pass (text min 20.5204:1, marks min 20.3974:1); full/mobile/grayscale viewed; record and exact file identity validated. No revision to original historical grade or candidate instructions. Actual destination overlay remains separate. Synthetic correction PNG, pixel samples, margins and record are included in evaluations/fixtures/social-media-pictograph-v022-followup."
+    },
+    "codex_catalog_discovery": {
+      "state": "passed",
+      "scope": "native",
+      "evidence": "Previous actual catalog tests plus fresh isolated app-server listing again found exact enabled candidate entrypoint path and expected SHA."
+    },
+    "chatgpt_native_activation_and_delivery": {
+      "state": "not_run",
+      "scope": "native",
+      "evidence": "Owner-authorized private ChatGPT skill installation verified; exact generated instruction body preserved, repository-only version YAML key omitted for the native validator. Native installed-skill invocation, operation handling and download receipt are not yet observed."
+    },
+    "claude_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Blocked from previous human-verification challenge; explicitly left blocked by owner. No new sign-in or submission attempted."
+    },
+    "cursor_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Native Cursor IDE absent; earlier unrelated restricted sign-in origin was not retried; no native operation. Prior bounded portability proxy only. Fresh inventory confirmed native Cursor IDE/CLI absent; plugin search found no native Cursor connector. Prior restricted origin not retried."
+    },
+    "codex_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Fresh native explicit skill selection accepted and turn completed, but exact skill body not observed; file change failed, public response confirms shell failure, zero PNGs, source-only SVG fallback, no native delivery. See codex-native-rerun.log and native-activation.json. Fresh official Codex sandbox canary under workspace-write with network disabled exited 1 before executing echo: bwrap NETLINK_ROUTE socket operation not permitted. No restrictions relaxed."
+    },
+    "hosted_linux_ci": {
+      "state": "not_run",
+      "scope": "hosted_ci",
+      "evidence": "Prior local Linux Python 3.12/Pillow 13.0.0 and supplementary Python 3.13/Pillow 11.1.0 pass; hosted candidate CI will be checked on this PR, not claimed in advance."
+    },
+    "hosted_windows_ci": {
+      "state": "not_run",
+      "scope": "hosted_ci",
+      "evidence": "No previous hosted candidate Windows run; to be checked on this PR, not claimed in advance."
+    },
+    "destination_overlay_review": {
+      "state": "not_run",
+      "scope": "destination",
+      "evidence": "No authorized actual social account preview/upload; local visual margin correction not destination overlay acceptance."
+    }
+  }
+}

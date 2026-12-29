@@ -167,4 +167,15 @@ The [2026-11-03 integration report](candidate-integration-2026-11-03.md) covers 
 
 - [Food Analyzer report restoration](food-report-layout-2026-11-03.md): compact historical presentation restored in the candidate only; synthetic layout/safety scenarios and explicit evidence limits.
 
+- [Social Media Pictograph](social-media-pictograph-2026-12-29.md): independent canonical candidate; offline exact-count rendering and accessibility checks with synthetic prompt/image cases. Native behavior and installation remain untested.
+
+- [Social Media Pictograph v0.2.0 remediation](social-media-pictograph-v020-2026-12-29.md): candidate-only fixes and bounded regression/re-evaluation; earlier v0.1.0 results remain separate. No native-host certification or promotion.
+
+- [Social Media Pictograph v0.1.0 independent behavior review](social-media-pictograph-v010-independent-2026-12-29.md): historical scoped evidence, no native promotion.
+- [Social Media Pictograph v0.2.0 canonical review](social-media-pictograph-v020-canonical-review-2026-12-29.md): five findings and integration/promotion gates.
+- [Social Media Pictograph v0.2.1 review](social-media-pictograph-v021-2026-12-29.md): remediation and bounded retest; [version-bound evidence index](social-media-pictograph-evidence-index.json).
+- [Social Media Pictograph v0.2.2 canonical review](social-media-pictograph-v022-2026-12-29.md): strict bounded response records, actual contrast retest, separate native catalog/activation evidence, [promotion checklist](social-media-pictograph-promotion-gates-v022.json) and [native acceptance runbook](social-media-pictograph-v022-native-acceptance.md). Promotion remains on hold.
+
+- [Social Media Pictograph v0.2.2 owner-authorized integration review](social-media-pictograph-v022-owner-review-2026-12-29.md): separate corrected artwork, local dual-runtime validation, private installation, and retained native/production gates.
+
 - [Room Privacy Inspector](room-privacy-inspector-2026-11-04.md): standalone non-invasive guest walkthrough, supplied-evidence review, optional equipment limits, synthetic contract checks and bounded internal text evaluation. No room-clearance, native-host or field-performance certification.

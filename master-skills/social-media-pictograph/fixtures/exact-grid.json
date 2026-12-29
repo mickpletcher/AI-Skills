@@ -1,0 +1,10 @@
+{
+  "title": "Workshop tasks",
+  "unit": 3,
+  "unit_label": "tasks",
+  "groups": [
+    {"label": "Completed", "value": 12},
+    {"label": "Pending", "value": 6},
+    {"label": "Blocked", "value": 0}
+  ]
+}

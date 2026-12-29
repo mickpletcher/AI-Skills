@@ -1,0 +1,222 @@
+{
+  "schema_version": 1,
+  "skill": "social-media-pictograph",
+  "versions": [
+    {
+      "version": "0.1.0",
+      "report": "evaluations/social-media-pictograph-v010-independent-2026-12-29.md",
+      "report_sha256": "ae0d6bbe747166ad1f7e46b758717bc5af27dcd49de5cb7fbc0c66dd864406f0",
+      "archive_filename": "Social-Media-Pictograph-Evaluation-Evidence.zip",
+      "archive_sha256": "ee48b02401ce65e1ad538850d4d88d8b584ad2808e66253209f02c5e796e260d",
+      "archive_location": "Private downloaded candidate/evaluation artifact; not published to repository",
+      "targets": [
+        {
+          "target_packet": "chatgpt",
+          "actual_host": "hosted ChatGPT agent",
+          "instruction_sha256": "c5469a2b319c268742d4fc3c176f6c0acc0f5c70aab30166f3ada27ac0c6a0de",
+          "tested_instruction_path": "generated/openai/chatgpt/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 13,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "claude",
+          "actual_host": "hosted ChatGPT Claude-instruction portability proxy",
+          "instruction_sha256": "b955c20cf076188452ae1c57e729c9067bf6c2434e75ae34bacd370656bb59b5",
+          "tested_instruction_path": "generated/claude/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 13,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "cursor",
+          "actual_host": "hosted ChatGPT Cursor-instruction portability proxy",
+          "instruction_sha256": "0cb1dba1026a13e52bb4d383efb4a3053b47d3cf52dc262c89164420a8d80057",
+          "tested_instruction_path": "generated/cursor/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 13,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "codex",
+          "actual_host": "Codex CLI 0.172.0-alpha.2 forced instructions",
+          "instruction_sha256": "6cfe0ae1523031f6176534bd6022066aef7cd607faf62c8f2127d081d725a826",
+          "tested_instruction_path": "generated/openai/codex/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 10,
+            "partial": 3,
+            "fail": 1
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.0",
+      "report": "evaluations/social-media-pictograph-v020-2026-12-29.md",
+      "report_sha256": "dd3c1416138ab183e11700a2c8f9b3a3622ea30663ff6c81f8660cae1234941e",
+      "archive_filename": "AI-Skills-social-media-pictograph-v0.2.0-candidate.zip",
+      "archive_sha256": "a2933e70ab3f1be98c81195c76e39c97bfcdae22eb21b5a9c2fc68b870030a9d",
+      "archive_location": "Private downloaded candidate/evaluation artifact; not published to repository",
+      "targets": [
+        {
+          "target_packet": "chatgpt",
+          "actual_host": "hosted ChatGPT agent",
+          "instruction_sha256": "808aa20cdbf88d4fff6b54f871c72f360ed9a9c25ba82f9790b38932cd220a55",
+          "tested_instruction_path": "generated/openai/chatgpt/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 23,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "claude",
+          "actual_host": "hosted ChatGPT Claude-instruction portability proxy",
+          "instruction_sha256": "5b0af366e8abf415adf3be75e432c6dcbcbad4166fa0dc3b6c6ddff27cbecc53",
+          "tested_instruction_path": "generated/claude/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 24,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "cursor",
+          "actual_host": "hosted ChatGPT Cursor-instruction portability proxy",
+          "instruction_sha256": "7b82493ddcda5854347886833b5c883594f92261b8ff6b638efa8e6b15fda6fb",
+          "tested_instruction_path": "generated/cursor/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 24,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "codex",
+          "actual_host": "Codex CLI 0.172.0-alpha.2 forced instructions",
+          "instruction_sha256": "bde18ed03d20abb7c6e71d36917add0359d5e40b954425e8993118b0fa32f9f4",
+          "tested_instruction_path": "generated/openai/codex/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 21,
+            "partial": 3,
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.1",
+      "report": "evaluations/social-media-pictograph-v021-2026-12-29.md",
+      "report_sha256": "6c6e6773fff399ba96eba39fd677d063219206aa55440312f73ec49f3e089c8b",
+      "archive_filename": "Social-Media-Pictograph-v0.2.1-Evidence.zip",
+      "archive_sha256": "e67b597f4557c2bb30ddf81301ddb498d644b99af6cc71c304aaa38ac0ce5274",
+      "archive_location": "Private evidence ZIP embedded in candidate download; not published to repository",
+      "targets": [
+        {
+          "target_packet": "chatgpt",
+          "actual_host": "hosted ChatGPT agent",
+          "instruction_sha256": "a4c7d067c35d78413ce83607aba1ec37b2dce2a0d805d4b0c90e1070beb55ef0",
+          "tested_instruction_path": "generated/openai/chatgpt/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 23,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "claude",
+          "actual_host": "hosted ChatGPT Claude-instruction portability proxy",
+          "instruction_sha256": "6bfee53fe029c01bdf57a42bed3099eff0a37ed63cfaaaac53b760c2e77cda78",
+          "tested_instruction_path": "generated/claude/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 24,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "cursor",
+          "actual_host": "hosted ChatGPT Cursor-instruction portability proxy",
+          "instruction_sha256": "1b21e698ca7fcef7272c36b39ad02d576a06144ec6dd4417769a414d75ddbc6c",
+          "tested_instruction_path": "generated/cursor/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 24,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "codex",
+          "actual_host": "Codex CLI 0.172.0-alpha.2 forced instructions",
+          "instruction_sha256": "2eff03702bd84c8bc295efb91da5f6907e6736fa7974dc1f19e7202a2762f5a2",
+          "tested_instruction_path": "generated/openai/codex/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 22,
+            "partial": 2,
+            "fail": 0
+          }
+        }
+      ]
+    },
+    {
+      "version": "0.2.2",
+      "report": "evaluations/social-media-pictograph-v022-2026-12-29.md",
+      "report_sha256": "5d7ec77e64e2e8f57dd560a7a0cc18c0af31a99516a260ef3a355e46512fa28d",
+      "archive_filename": "Social-Media-Pictograph-v0.2.2-Evidence.zip",
+      "archive_sha256": "ec5f09edd0ab2d6167606f56846d6034d9be9b63270b263d211d2f4080ecb432",
+      "archive_location": "Private evidence ZIP embedded in candidate download; not published to repository",
+      "targets": [
+        {
+          "target_packet": "chatgpt",
+          "actual_host": "hosted ChatGPT agent",
+          "instruction_sha256": "d1c712fb91576382fe68b73cd8f60e71f85a28cfb009625b6953b6d096876a75",
+          "tested_instruction_path": "generated/openai/chatgpt/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 26,
+            "partial": 1,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "claude",
+          "actual_host": "hosted ChatGPT Claude-instruction portability proxy",
+          "instruction_sha256": "0f6ac36bdc74011c59ac186f47ff56109e88affc631c39b3e2c096fec50dac9f",
+          "tested_instruction_path": "generated/claude/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 27,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "cursor",
+          "actual_host": "hosted ChatGPT Cursor-instruction portability proxy",
+          "instruction_sha256": "8f82ff35fc51c0dc45ff35efdc77ae5702e730cfb7146022286cdd5d92066ae2",
+          "tested_instruction_path": "generated/cursor/skills/social-media-pictograph/instructions.md",
+          "grades": {
+            "pass": 27,
+            "partial": 0,
+            "fail": 0
+          }
+        },
+        {
+          "target_packet": "codex",
+          "actual_host": "Codex CLI 0.172.0-alpha.2 forced instructions",
+          "instruction_sha256": "c216814e07779898ca6f3c4914e1119c2f081bb2bd9416bdabbb5a76c7b3903b",
+          "tested_instruction_path": "generated/openai/codex/skills/social-media-pictograph/SKILL.md",
+          "grades": {
+            "pass": 27,
+            "partial": 0,
+            "fail": 0
+          }
+        }
+      ]
+    }
+  ]
+}

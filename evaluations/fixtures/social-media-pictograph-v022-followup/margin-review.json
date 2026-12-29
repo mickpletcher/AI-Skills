@@ -1,0 +1,75 @@
+{
+  "dimensions": [
+    1254,
+    1254
+  ],
+  "threshold_tests": [
+    {
+      "threshold": 64,
+      "bbox_exclusive": [
+        351,
+        250,
+        905,
+        920
+      ],
+      "margin_percent": {
+        "left": 27.990430622009573,
+        "top": 19.936204146730464,
+        "right": 27.830940988835728,
+        "bottom": 26.6347687400319
+      },
+      "pass": true
+    },
+    {
+      "threshold": 128,
+      "bbox_exclusive": [
+        351,
+        249,
+        905,
+        920
+      ],
+      "margin_percent": {
+        "left": 27.990430622009573,
+        "top": 19.85645933014354,
+        "right": 27.830940988835728,
+        "bottom": 26.6347687400319
+      },
+      "pass": true
+    },
+    {
+      "threshold": 200,
+      "bbox_exclusive": [
+        350,
+        249,
+        906,
+        921
+      ],
+      "margin_percent": {
+        "left": 27.91068580542265,
+        "top": 19.85645933014354,
+        "right": 27.751196172248804,
+        "bottom": 26.555023923444978
+      },
+      "pass": true
+    },
+    {
+      "threshold": 240,
+      "bbox_exclusive": [
+        350,
+        249,
+        906,
+        921
+      ],
+      "margin_percent": {
+        "left": 27.91068580542265,
+        "top": 19.85645933014354,
+        "right": 27.751196172248804,
+        "bottom": 26.555023923444978
+      },
+      "pass": true
+    }
+  ],
+  "minimum_margin_percent": 19.85645933014354,
+  "minimum_required_percent": 8,
+  "visual_review": "Full image, actual 360px and grayscale preview viewed: words and icons crisp, no clipping; all four safe areas clear. Not an actual destination preview."
+}

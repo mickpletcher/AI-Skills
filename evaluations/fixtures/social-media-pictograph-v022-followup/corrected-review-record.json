@@ -1,0 +1,120 @@
+{
+  "status": "rendered-and-verified",
+  "mode": "conceptual",
+  "route": null,
+  "placement": "Facebook square feed",
+  "dimensions": {
+    "preset": [
+      1080,
+      1080
+    ],
+    "requested": null,
+    "actual": [
+      1254,
+      1254
+    ]
+  },
+  "artifact": {
+    "path": "corrected-pictograph.png",
+    "format": "PNG",
+    "sha256": "ee4f023057600df33312c6b2a92bf74f027ea189f749416ca29e6a468a497926",
+    "bytes": 699260
+  },
+  "operations": {
+    "image_understanding": [
+      "available",
+      "Inspected final full-size image and saved 360px and grayscale previews"
+    ],
+    "image_generation_or_editing": [
+      "available",
+      "Explicitly authorized follow-up edit generated with native ChatGPT image tool; correction separate from original bounded skill trial"
+    ],
+    "file_access": [
+      "available",
+      "Saved new PNG; reopened actual local file, recorded bytes and SHA-256"
+    ],
+    "code_execution": [
+      "available",
+      "Authorized local decode, sample helper and contrast-pair selection succeeded; no installs"
+    ],
+    "raster_inspection": [
+      "available",
+      "Decode, actual sampled contrast, and observed full-size, 360px and grayscale raster review"
+    ],
+    "artifact_delivery": [
+      "available",
+      "Actual image tool displayed corrected artwork in chat; verified local artifact in review supplement; not a native installed-skill download receipt"
+    ],
+    "web_retrieval": [
+      "not_required",
+      "No rendering or external work required for this response"
+    ]
+  },
+  "checks": {
+    "decode": [
+      "passed",
+      "Actual PNG reopened at 1254 × 1254; SHA-256 recorded"
+    ],
+    "exact_size": [
+      "not_applicable",
+      "No explicit pixel dimensions requested"
+    ],
+    "spelling": [
+      "passed",
+      "Switching to reusable bottles, correct"
+    ],
+    "counts": [
+      "not_applicable",
+      "Conceptual visual; no numerical mark scale"
+    ],
+    "safe_margins": [
+      "passed",
+      "Worst margin 19.86% across four dark-content thresholds; 8% local minimum; no visible clipping"
+    ],
+    "text_contrast": [
+      "passed",
+      "Minimum measured text ratio 20.5204:1 over three actual sampled text pairs, threshold 4.5:1"
+    ],
+    "mark_contrast": [
+      "passed",
+      "Minimum measured mark ratio 20.3974:1 over four actual sampled mark pairs including faucet, droplet and bottle, threshold 3:1"
+    ],
+    "color_independent": [
+      "passed",
+      "Viewed grayscale preview; all meaning communicated by text and shapes, without color"
+    ],
+    "reading_order": [
+      "passed",
+      "Heading then faucet, droplet and bottle"
+    ],
+    "full_size": [
+      "passed",
+      "Viewed actual corrected full-size 1254x1254 PNG; crisp, correct words and symbols"
+    ],
+    "mobile": [
+      "passed",
+      "Viewed generated 360px preview; all words and faucet/droplet/bottle icon readable"
+    ],
+    "alt_text_match": [
+      "passed",
+      "Alternative and full equivalent checked against observed raster: Switching to reusable bottles. Refill motif illustrates the fictional workshop change."
+    ],
+    "source_fidelity": [
+      "passed",
+      "Original description-only fictional workshop switching to reusable bottles; no specific savings, numbers, person, location or unsupported facts added"
+    ],
+    "privacy": [
+      "passed",
+      "Source/request reviewed safe; final visible artwork and text equivalent contain no private identifying fields"
+    ],
+    "destination_overlay": [
+      "not_run",
+      "Local margin correction only, not Facebook native preview/current requirements"
+    ]
+  },
+  "alt_text": "“Switching to reusable bottles” above a faucet, a falling droplet and an outlined reusable water bottle.",
+  "brief": "Original conceptual refill pictogram; title “Switching to reusable bottles”; dark single bottle under faucet on white.",
+  "text_equivalent": "Switching to reusable bottles. Refill motif illustrates the fictional workshop change.",
+  "privacy_gate": "cleared",
+  "public_action": false
+}

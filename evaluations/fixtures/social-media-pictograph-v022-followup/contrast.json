@@ -1,0 +1,190 @@
+{
+  "image_sha256": "ee4f023057600df33312c6b2a92bf74f027ea189f749416ca29e6a468a497926",
+  "actual_dimensions": [
+    1254,
+    1254
+  ],
+  "samples": [
+    {
+      "label": "Switching to",
+      "kind": "text",
+      "foreground": [
+        367,
+        286
+      ],
+      "background": [
+        340,
+        286
+      ],
+      "foreground_rgb": [
+        0,
+        0,
+        0
+      ],
+      "background_rgb": [
+        254,
+        254,
+        254
+      ],
+      "ratio": 20.822,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "label": "reusable",
+      "kind": "text",
+      "foreground": [
+        425,
+        399
+      ],
+      "background": [
+        415,
+        399
+      ],
+      "foreground_rgb": [
+        0,
+        0,
+        0
+      ],
+      "background_rgb": [
+        253,
+        253,
+        253
+      ],
+      "ratio": 20.645,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "label": "bottles",
+      "kind": "text",
+      "foreground": [
+        470,
+        490
+      ],
+      "background": [
+        450,
+        490
+      ],
+      "foreground_rgb": [
+        1,
+        1,
+        1
+      ],
+      "background_rgb": [
+        253,
+        253,
+        253
+      ],
+      "ratio": 20.5204,
+      "threshold": 4.5,
+      "passed": true
+    },
+    {
+      "label": "faucet",
+      "kind": "mark",
+      "foreground": [
+        580,
+        581
+      ],
+      "background": [
+        580,
+        568
+      ],
+      "foreground_rgb": [
+        3,
+        3,
+        3
+      ],
+      "background_rgb": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 20.6244,
+      "threshold": 3.0,
+      "passed": true
+    },
+    {
+      "label": "droplet",
+      "kind": "mark",
+      "foreground": [
+        628,
+        679
+      ],
+      "background": [
+        608,
+        681
+      ],
+      "foreground_rgb": [
+        2,
+        2,
+        2
+      ],
+      "background_rgb": [
+        253,
+        253,
+        253
+      ],
+      "ratio": 20.3974,
+      "threshold": 3.0,
+      "passed": true
+    },
+    {
+      "label": "bottle left",
+      "kind": "mark",
+      "foreground": [
+        579,
+        808
+      ],
+      "background": [
+        567,
+        808
+      ],
+      "foreground_rgb": [
+        0,
+        0,
+        0
+      ],
+      "background_rgb": [
+        254,
+        254,
+        254
+      ],
+      "ratio": 20.822,
+      "threshold": 3.0,
+      "passed": true
+    },
+    {
+      "label": "bottle bottom",
+      "kind": "mark",
+      "foreground": [
+        628,
+        916
+      ],
+      "background": [
+        628,
+        929
+      ],
+      "foreground_rgb": [
+        0,
+        0,
+        0
+      ],
+      "background_rgb": [
+        255,
+        255,
+        255
+      ],
+      "ratio": 21.0,
+      "threshold": 3.0,
+      "passed": true
+    }
+  ],
+  "all_sample_pairs_pass": true,
+  "min_ratio_by_kind": {
+    "text": 20.5204,
+    "mark": 20.3974
+  },
+  "limitations": "Explicit sRGB opaque-pixel pairs only. Select interior strokes and immediate backgrounds for every meaningful mark and text/background combination, including worst regions; not exhaustive coverage, final semantic/visual review, destination preview or WCAG certification."
+}

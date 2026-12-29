@@ -177,3 +177,5 @@ The [2026-11-03 integration report](candidate-integration-2026-11-03.md) covers 
 - [Social Media Pictograph v0.2.2 canonical review](social-media-pictograph-v022-2026-12-29.md): strict bounded response records, actual contrast retest, separate native catalog/activation evidence, [promotion checklist](social-media-pictograph-promotion-gates-v022.json) and [native acceptance runbook](social-media-pictograph-v022-native-acceptance.md). Promotion remains on hold.
 
 - [Social Media Pictograph v0.2.2 owner-authorized integration review](social-media-pictograph-v022-owner-review-2026-12-29.md): separate corrected artwork, local dual-runtime validation, private installation, and retained native/production gates.
+
+- [Room Privacy Inspector](room-privacy-inspector-2026-11-04.md): standalone non-invasive guest walkthrough, supplied-evidence review, optional equipment limits, synthetic contract checks and bounded internal text evaluation. No room-clearance, native-host or field-performance certification.

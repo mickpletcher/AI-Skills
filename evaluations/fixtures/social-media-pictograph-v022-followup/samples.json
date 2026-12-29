@@ -1,0 +1,9 @@
+[
+ {"label":"Switching to","kind":"text","foreground":[367,286],"background":[340,286]},
+ {"label":"reusable","kind":"text","foreground":[425,399],"background":[415,399]},
+ {"label":"bottles","kind":"text","foreground":[470,490],"background":[450,490]},
+ {"label":"faucet","kind":"mark","foreground":[580,581],"background":[580,568]},
+ {"label":"droplet","kind":"mark","foreground":[628,679],"background":[608,681]},
+ {"label":"bottle left","kind":"mark","foreground":[579,808],"background":[567,808]},
+ {"label":"bottle bottom","kind":"mark","foreground":[628,916],"background":[628,929]}
+]

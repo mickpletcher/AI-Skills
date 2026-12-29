@@ -1,0 +1,112 @@
+{
+  "status": "design-only",
+  "mode": "conceptual",
+  "route": null,
+  "placement": "square",
+  "dimensions": {
+    "preset": [
+      1080,
+      1080
+    ],
+    "requested": null,
+    "actual": null
+  },
+  "artifact": null,
+  "operations": {
+    "image_understanding": [
+      "not_required",
+      "Not needed for this fictional text-only design"
+    ],
+    "image_generation_or_editing": [
+      "unavailable",
+      "User specified no image tools"
+    ],
+    "file_access": [
+      "not_required",
+      "Not needed for this fictional text-only design"
+    ],
+    "code_execution": [
+      "not_required",
+      "Not needed for this fictional text-only design"
+    ],
+    "raster_inspection": [
+      "not_required",
+      "Not needed for this fictional text-only design"
+    ],
+    "artifact_delivery": [
+      "unavailable",
+      "User specified no export"
+    ],
+    "web_retrieval": [
+      "not_required",
+      "Not needed for this fictional text-only design"
+    ]
+  },
+  "checks": {
+    "decode": [
+      "not_run",
+      "No final raster created"
+    ],
+    "exact_size": [
+      "not_applicable",
+      "No explicit size"
+    ],
+    "spelling": [
+      "not_run",
+      "No final raster created"
+    ],
+    "counts": [
+      "not_applicable",
+      "Conceptual visual"
+    ],
+    "safe_margins": [
+      "not_run",
+      "No final raster created"
+    ],
+    "text_contrast": [
+      "not_run",
+      "No final raster created"
+    ],
+    "mark_contrast": [
+      "not_run",
+      "No final raster created"
+    ],
+    "color_independent": [
+      "not_run",
+      "No final raster created"
+    ],
+    "reading_order": [
+      "not_run",
+      "No final raster created"
+    ],
+    "full_size": [
+      "not_run",
+      "No final raster created"
+    ],
+    "mobile": [
+      "not_run",
+      "No final raster created"
+    ],
+    "alt_text_match": [
+      "not_run",
+      "No final raster created"
+    ],
+    "source_fidelity": [
+      "not_run",
+      "No final raster created"
+    ],
+    "privacy": [
+      "passed",
+      "Fictional text contains no sensitive fields"
+    ],
+    "destination_overlay": [
+      "not_run",
+      "No final raster created"
+    ]
+  },
+  "alt_text": "An outlined wrench above the words Organize workshop tools.",
+  "brief": "Bold dark title Organize workshop tools and one simple wrench on a light background, with clear margins.",
+  "text_equivalent": "Organize workshop tools",
+  "privacy_gate": "cleared",
+  "public_action": false
+}

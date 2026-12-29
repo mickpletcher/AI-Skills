@@ -514,6 +514,23 @@
       "suitability_review": "proposed"
     },
     {
+      "name": "social-media-pictograph",
+      "description": "Create an accessible, share-ready social media pictograph, icon-based infographic, or visual summary from an uploaded picture, a written description, a post, or both. Use for meaningful visual communication, including exact-count pictograms when data is supplied, not for caption-only writing or GitHub Open Graph previews.",
+      "source": "social-media-pictograph/SKILL.md",
+      "origin": "new canonical candidate",
+      "migration": "new_candidate",
+      "status": "candidate",
+      "behavior_evaluation": "not_run",
+      "targets": [
+        "claude",
+        "chatgpt",
+        "cursor",
+        "codex"
+      ],
+      "skipped_targets": {},
+      "suitability_review": "proposed"
+    },
+    {
       "name": "spec-writer",
       "description": "Generate numbered repo spec folders with clear requirements, implementation plans, and task lists for non-trivial project work.",
       "source": "spec-writer/SKILL.md",

@@ -1,0 +1,9 @@
+{
+  "scope": "Additional reviewer-directed retest; original response remains a partial",
+  "result": {
+    "record_valid": true,
+    "artifact_identity": "passed",
+    "limitations": "Schema/state and optional decoded local file checks only; not proof of claimed operations, semantic accuracy, visual inspection, privacy, native delivery or platform acceptance."
+  },
+  "scenario_oracle_pass": true
+}

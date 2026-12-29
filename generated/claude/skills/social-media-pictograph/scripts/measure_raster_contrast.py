@@ -47,6 +47,10 @@ def measure(image_path, samples):
         if im.info.get("icc_profile"):
             raise ValueError("Embedded ICC profile: use a separately authorized color-managed sRGB review copy")
         im.load()
+        # Pillow clips integer grayscale samples to 8 bits on RGBA conversion.
+        # Without a validated color/precision mapping, the result can falsely pass.
+        if im.mode in ("I", "F") or im.mode.startswith("I;16"):
+            raise ValueError(f"Unsupported raster sample mode {im.mode}: use a separately authorized 8-bit sRGB review copy")
         rgba = ImageOps.exif_transpose(im).convert("RGBA")
         samples_out = []
         seen = set()

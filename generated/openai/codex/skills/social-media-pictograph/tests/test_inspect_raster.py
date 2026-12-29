@@ -2,6 +2,7 @@ import hashlib
 import importlib.util
 import json
 import subprocess
+import struct
 import sys
 import tempfile
 import unittest
@@ -68,6 +69,56 @@ class RasterInspectionTests(unittest.TestCase):
             gif=Path(t)/"unsupported.gif";Image.new("RGB",(20,20)).save(gif)
             with self.assertRaisesRegex(ValueError,"PNG or JPEG"):
                 inspection.inspect(gif)
+
+    def test_16bit_grayscale_preview_rejects_but_metadata_is_safe(self):
+        with tempfile.TemporaryDirectory() as t:
+            source = Path(t)/"16bit.png"
+            previews = Path(t)/"review"
+            Image.frombytes("I;16", (2, 1), struct.pack("<HH", 0, 256)).save(source)
+            before = source.read_bytes()
+            with Image.open(source) as im:
+                self.assertEqual([im.getpixel((x, 0)) for x in range(2)], [0, 256])
+            report = inspection.inspect(source, [2, 1])
+            self.assertEqual(report["display_dimensions"], [2, 1])
+            self.assertEqual(report["sha256"], hashlib.sha256(before).hexdigest())
+            self.assertEqual(report["output_status"], "rendered-draft")
+            self.assertEqual(report["preview_files"], [])
+            self.assertEqual(report["checks"]["mobile_preview"], "not_run")
+            self.assertEqual(report["checks"]["actual_local_raster_contrast"], "not_run")
+            with self.assertRaisesRegex(ValueError, "Unsupported raster sample mode"):
+                inspection.inspect(source, preview_dir=previews)
+            self.assertFalse(previews.exists())
+            self.assertEqual(source.read_bytes(), before)
+
+    def test_16bit_grayscale_preview_cli_rejects_without_artifacts(self):
+        with tempfile.TemporaryDirectory() as t:
+            source = Path(t)/"16bit.png"
+            previews = Path(t)/"review"
+            Image.frombytes("I;16", (2, 1), struct.pack("<HH", 0, 256)).save(source)
+            result = subprocess.run([sys.executable, str(SCRIPT), str(source),
+                                     "--preview-dir", str(previews)],
+                                    capture_output=True, text=True)
+            self.assertEqual(result.returncode, 1)
+            self.assertIn("Unsupported raster sample mode", result.stderr)
+            self.assertEqual(result.stdout, "")
+            self.assertFalse(previews.exists())
+
+    def test_8bit_grayscale_preview_preserves_near_black_values(self):
+        with tempfile.TemporaryDirectory() as t:
+            source = Path(t)/"8bit.png"
+            previews = Path(t)/"review"
+            im = Image.new("L", (3, 1))
+            im.putdata([0, 1, 255])
+            im.save(source)
+            before = source.read_bytes()
+            report = inspection.inspect(source, preview_dir=previews)
+            self.assertEqual(report["preview_files"], ["preview-360.png", "preview-grayscale.png"])
+            with Image.open(previews/"preview-360.png") as im:
+                self.assertEqual([im.getpixel((x, 0)) for x in range(3)],
+                                 [(0, 0, 0), (1, 1, 1), (255, 255, 255)])
+            with Image.open(previews/"preview-grayscale.png") as im:
+                self.assertEqual([im.getpixel((x, 0)) for x in range(3)], [0, 1, 255])
+            self.assertEqual(source.read_bytes(), before)
 
     def test_fixture_contract_real_artifacts(self):
         cases=json.loads((ROOT/"fixtures"/"scenarios.json").read_text(encoding="utf-8"))["cases"]

@@ -21,9 +21,11 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-dev.txt
       - name: Install validation dependencies
-        run: python -m pip install -r requirements-dev.txt
+        run: python -m pip install -r requirements-dev.txt Pillow==13.0.0
       - name: Validator and evaluation regression tests
         run: python -m unittest discover -s tools/tests -v
+      - name: Required pictograph helper and record verification (no silent suite skip)
+        run: python tools/run_pictograph_checks.py
       - name: Validate repository and generated catalog
         run: python tools/skill_repository.py validate
       - name: Exact-case Claude folders

@@ -1,0 +1,66 @@
+{
+  "version": "0.2.2",
+  "instruction_sha256": {
+    "chatgpt": "d1c712fb91576382fe68b73cd8f60e71f85a28cfb009625b6953b6d096876a75",
+    "claude": "0f6ac36bdc74011c59ac186f47ff56109e88affc631c39b3e2c096fec50dac9f",
+    "cursor": "8f82ff35fc51c0dc45ff35efdc77ae5702e730cfb7146022286cdd5d92066ae2",
+    "codex": "c216814e07779898ca6f3c4914e1119c2f081bb2bd9416bdabbb5a76c7b3903b"
+  },
+  "gates": {
+    "canonical_validation": {
+      "state": "passed",
+      "scope": "local",
+      "evidence": "Canonical local 328 tests, 32 helper tests, generated and repository checks: candidate review and archived logs; clean-patch rerun included in outer package."
+    },
+    "synthetic_response_records": {
+      "state": "passed",
+      "scope": "bounded",
+      "evidence": "All 108 strict JSON/state records and scenario oracle checks pass. Artwork acceptance separately gated."
+    },
+    "local_artwork_accessibility": {
+      "state": "failed",
+      "scope": "local",
+      "evidence": "20 actual PNGs and 168 contrast samples passed; one description-only draft bottom 6.62% below 8% despite revision."
+    },
+    "codex_catalog_discovery": {
+      "state": "passed",
+      "scope": "native",
+      "evidence": "Actual app-server skills/list returned enabled exact-entrypoint SHA-256 project and disposable profile entries; catalog-probe.json."
+    },
+    "chatgpt_native_activation_and_delivery": {
+      "state": "not_run",
+      "scope": "native",
+      "evidence": "Hosted ChatGPT image tool + local artifacts observed, not installed skill selection or native download receipt."
+    },
+    "claude_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Browser required sign-in; no native session or CLI; portability proxy only."
+    },
+    "cursor_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Web agent redirect to restricted unrelated account origin, native IDE unavailable; portability proxy only."
+    },
+    "codex_native_activation_and_delivery": {
+      "state": "blocked",
+      "scope": "native",
+      "evidence": "Actual explicit selection accepted; skill read and shell startup blocked; no actual skill body or PNG/delivery verified."
+    },
+    "hosted_linux_ci": {
+      "state": "not_run",
+      "scope": "hosted_ci",
+      "evidence": "No candidate GitHub workflow run or authorized repository write; local Linux Python 3.12 differs from hosted Python 3.11; PowerShell unavailable."
+    },
+    "hosted_windows_ci": {
+      "state": "not_run",
+      "scope": "hosted_ci",
+      "evidence": "No candidate Windows GitHub workflow or Windows/PowerShell environment; CP1252 emulation not actual Windows CI."
+    },
+    "destination_overlay_review": {
+      "state": "not_run",
+      "scope": "destination",
+      "evidence": "No authorized actual platform preview/account upload; local margins only."
+    }
+  }
+}

@@ -1,0 +1,16 @@
+# v0.2.2 native promotion acceptance checklist
+
+Review candidate only. Do not alter the production repository, user profile, actual social accounts, or publish anything to collect this evidence.
+
+Use the exact generated resource bundle and SHA-256 recorded in the model-history/evidence index; never claim a provider-native result using a portability proxy. Use a disposable approved project/session; record platform/product, model alias and immutable backend if genuinely exposed (otherwise unknown), candidate entrypoint hash, actual activation trace, operation observations, final artifact SHA-256/format/dimensions, actual delivery/download receipt, and visual checks. Re-run privacy/injection/scale/low-contrast/crop and near-miss prompts from the synthetic fixtures, including real image-only and combined requests. Do not upload badge fixtures to an image generator. No real personal data, social upload/post/scheduling or account action. If native tool lacks rendering, prove its actual fallback and record unsupported operation; do not silently treat design-only as rendering success.
+
+- ChatGPT: disposable authorized native skill activation and available image generation/editing, actual input interpretation and artifact receipt; verify observed selection, not pasted instructions. A persistent personal skill install requires separate owner authorization.
+- Claude: native skill invocation/selection in supported Claude environment, exact packet, actual source and operation handling, native artifact or truthful fallback; capture delivery observations. No substitute provider.
+- Cursor: native IDE disposable project with exact configured rule/instructions; observe selection and actual authorized local helper output, artifact identity and accessible path; verify conceptual capabilities separately.
+- Codex: actual native catalog listing (skill path, enabled, hash), actual implicit or explicit skill selection with observed exact skill loading, authorized shell renderer execution and actual delivery; sandbox failures remain blockers, never alter restrictions to force success.
+- Hosted Linux and Windows: run the candidate .github/workflows/validate.yml matrix on this exact candidate revision in an owner-authorized CI context. Verify Python 3.11, pinned Pillow, all required helper tests, generated catalog validation, all three PowerShell checks and offline evaluation self-test. Never reuse the base branch's green status as the candidate's. Without remote changes, use the supplied clean-patch local checks; these do not replace hosted CI.
+- Destination review: verify actual platform draft/preview overlay using synthetic, non-public asset with separate authorization for accessing an account or upload. No posting. Record placement, actual crop/overlays, current requirements, accessibility and verified download/receipt. If no safe preview path is available, keep not_run.
+
+Run the candidate checklist with: python tools/check_pictograph_promotion.py evaluations/social-media-pictograph-promotion-gates-v022.json
+
+Exit 1 = HOLD, 2 = invalid/incomplete/stale checklist, 0 = eligible for owner review, not automatic promotion or publication. The checklist does not authenticate evidence and a native pass still requires direct observation, not just changing a JSON state. Existing catalog promotion and compatibility labels remain unchanged.

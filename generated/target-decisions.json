@@ -365,6 +365,18 @@
       "cursor": "Primary workflow is domain advice, personal content or non-code analysis; no coding-target placement approved."
     }
   },
+  "social-media-pictograph": {
+    "adaptation_review": "Verify each host's actual input, rendering, file delivery and accessibility review capabilities before promotion; unsupported visual operations fall back to design-only output.",
+    "allowed": {
+      "chatgpt": "Conversational visual design and conditional native image generation/editing, image interpretation and artifact delivery.",
+      "claude": "Conversational image/description interpretation and design guidance, with rendering only if an authorized tool or local helper is actually available.",
+      "codex": "Authorized local artifact workflows and exact-count PNG generation/testing; native image understanding and generation are conditional.",
+      "cursor": "Editor-local visual briefs and exact-count PNG assets using the optional offline helper; native image capabilities are not assumed."
+    },
+    "review_status": "proposed",
+    "schema_version": 1,
+    "skipped": {}
+  },
   "spec-writer": {
     "adaptation_review": "Verify intended host capabilities and behavior before promotion.",
     "allowed": {

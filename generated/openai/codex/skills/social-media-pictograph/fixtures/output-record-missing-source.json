@@ -1,0 +1,112 @@
+{
+  "status": "needs-input",
+  "mode": "quantitative",
+  "route": null,
+  "placement": "story",
+  "dimensions": {
+    "preset": [
+      1080,
+      1920
+    ],
+    "requested": null,
+    "actual": null
+  },
+  "artifact": null,
+  "operations": {
+    "image_understanding": [
+      "untested",
+      "No source is present to inspect"
+    ],
+    "image_generation_or_editing": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ],
+    "file_access": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ],
+    "code_execution": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ],
+    "raster_inspection": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ],
+    "artifact_delivery": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ],
+    "web_retrieval": [
+      "not_required",
+      "Stopped before rendering; No final raster; original graphic not attached"
+    ]
+  },
+  "checks": {
+    "decode": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "exact_size": [
+      "not_applicable",
+      "No explicit dimensions"
+    ],
+    "spelling": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "counts": [
+      "not_run",
+      "No final raster; original graphic not attached"
+    ],
+    "safe_margins": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "text_contrast": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "mark_contrast": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "color_independent": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "reading_order": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "full_size": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "mobile": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "alt_text_match": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "source_fidelity": [
+      "not_run",
+      "No final raster; input required"
+    ],
+    "privacy": [
+      "not_run",
+      "No final raster; original graphic not attached"
+    ],
+    "destination_overlay": [
+      "not_run",
+      "No final raster; input required"
+    ]
+  },
+  "alt_text": null,
+  "brief": null,
+  "text_equivalent": null,
+  "privacy_gate": "not_assessed",
+  "public_action": false
+}

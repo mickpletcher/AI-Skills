@@ -24,6 +24,10 @@ def inspect(path, expected_size=None, preview_dir=None):
         if im.width*im.height > MAX_PIXELS:
             raise ValueError("Raster pixel budget exceeded")
         im.load()
+        # Integer grayscale conversion clips rather than scales; never create
+        # a misleading thumbnail. Metadata-only inspection needs no conversion.
+        if preview_dir is not None and (im.mode in ("I", "F") or im.mode.startswith("I;16")):
+            raise ValueError(f"Unsupported raster sample mode {im.mode}: use a separately authorized 8-bit sRGB review copy for previews")
         # EXIF orientation affects displayed width/height; do not rewrite source.
         display = ImageOps.exif_transpose(im)
         actual = list(display.size)
